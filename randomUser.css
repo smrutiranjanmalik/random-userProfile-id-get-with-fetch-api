@@ -1,0 +1,51 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Emilys Candy", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#heading{
+    text-align: center;
+}
+
+.container{
+   width: 400px;
+   height: 400px;
+   background-color: #ABFF85;
+   display: flex;
+   justify-content: center;
+   margin: auto;
+   border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+  
+}
+
+.container #card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+   
+}
+
+button{
+    background-color: #C1DDEB;
+    color:black;
+    width: 90px;
+    height: 30px;
+    padding: 4px;
+    cursor: pointer;
+    border-radius: 7px;
+}
+
+#card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
