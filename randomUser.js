@@ -10,7 +10,7 @@ let loding=document.getElementById("loding")
 async function myList(params) {
   
 try {
-   let Response=await fetch("https://randomuser.me/ap/")
+   let Response=await fetch("https://randomuser.me/api/")
     let data= await Response.json()
     
 if (!Response.ok) {
